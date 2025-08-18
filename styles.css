@@ -84,10 +84,11 @@
   margin: 0;
   padding: 0;
 }
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
 /* Improved font rendering and base styles */
 html {
-  font-family: 'Libertinus Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: "Josefin Sans", sans-serif;
   line-height: 1.6;
   color: var(--text-dark);
   background-color: var(--background-ivory);
@@ -99,7 +100,7 @@ html {
 
 body {
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--background-ivory) 0%, var(--light-cream) 100%);
+  background-color: #5ce458;
 }
 
 /* Typography Hierarchy */
@@ -131,7 +132,7 @@ a {
 
 a:hover,
 a:focus {
-  color: var(--primary-forest);
+  color: red;
   text-decoration: underline;
 }
 
@@ -231,7 +232,7 @@ a:focus {
 
 .nav-link:hover,
 .nav-link:focus {
-  background: rgba(255, 255, 255, 0.2);
+  background: red;
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
   text-decoration: none;
